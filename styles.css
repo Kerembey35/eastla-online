@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>East LA Online</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <div class="logo">EAST LA ONLINE</div>
+        <nav>
+            <ul>
+                <li><a href="#about">Hakkında</a></li>
+                <li><a href="#events">Etkinlikler</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+                <li><a href="#contact">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Doğu LA'nin Kalbine Hoş Geldin</h1>
+        <p>Kültür, sokak sanatı ve yaşam tarzı burada.</p>
+        <a href="#about" class="btn">Keşfet</a>
+    </section>
+
+    <section id="about" class="about">
+        <h2>Hakkımızda</h2>
+        <p>
+            East LA Online; Doğu Los Angeles kültürünü, hikâyelerini ve etkinliklerini dünyaya tanıtan bir platformdur.
+        </p>
+    </section>
+
+    <section id="events" class="events">
+        <h2>Yaklaşan Etkinlikler</h2>
+        <div class="event-cards">
+            <div class="card">
+                <h3>Grafiti Festivali</h3>
+                <p>15 Mart 2026 | East LA Plaza</p>
+            </div>
+            <div class="card">
+                <h3>Sokak Müzik Gecesi</h3>
+                <p>20 Mart 2026 | Sunset Stage</p>
+            </div>
+            <div class="card">
+                <h3>Dans Yarışması</h3>
+                <p>27 Mart 2026 | Main Hall</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h2>Galeri</h2>
+        <div class="images">
+            <img src="img1.jpg" alt="East LA Street Art">
+            <img src="img2.jpg" alt="East LA Crowd">
+            <img src="img3.jpg" alt="East LA Night">
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2>Bize Ulaş</h2>
+        <p>Email: info@eastla.online</p>
+        <p>Sosyal Medya: @eastla.online</p>
+    </footer>
+</body>
+</html>
